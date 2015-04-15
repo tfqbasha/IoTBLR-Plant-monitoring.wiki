@@ -8,9 +8,9 @@ More often than not, farmers do their duty with great dedication and with a lot 
 
 2. Microcontroller board- CC3200,an ultra low power board and has in built WiFi and an extremely powerful ARM Cortex M4 processor.  
 
-3.Actuator-A water pump that can be driven by a relay or a motor driver.   
+3. Actuator-A water pump that can be driven by a relay or a motor driver.   
 
-4.Cloud Platform- The cloud platform of choice was Xively. Data was sent to Xively where it was logged over time. The other alternative cloud platforms are thingspeak, carriots and more.
+4. Cloud Platform- The cloud platform of choice was Xively. Data was sent to Xively where it was logged over time. The other alternative cloud platforms are thingspeak, carriots and more.
 
 
 
